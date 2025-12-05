@@ -1,0 +1,235 @@
+.tools-page {
+  min-height: 100vh;
+  background-color: #FAF4DD;
+  padding-top: 100px;
+}
+
+.tools-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  transition: transform 0.3s ease-in-out;
+}
+
+.tools-container.shifted {
+  transform: translateX(-300px);
+}
+
+.tools-content {
+  max-width: 800px;
+  margin: 0 auto;
+  opacity: 0;
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+.tools-header {
+  margin-bottom: 2rem;
+}
+
+.tools-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0a2144;
+  margin-bottom: 1rem;
+  font-family: 'Merriweather', Georgia, serif;
+}
+
+.tools-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #4a5568;
+  margin-bottom: 2rem;
+}
+
+.tools-bullets ul {
+  padding-left: 20px; /* Indent bullet points */
+  margin-top: 12px;
+  margin-bottom: 20px;
+  list-style-type: disc; /* Default bullet style */
+}
+
+.tools-bullets li {
+  margin-bottom: 12px; /* Space between bullet points */
+  line-height: 1.6; /* Improves readability */
+  font-size: 16px;
+  color: #333; /* Darker text for readability */
+}
+
+.tools-bullets li strong {
+  font-weight: 600; /* Slightly bolder headings in bullets */
+}
+
+
+.strategy-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  width: 100%;
+  background-color: rgb(255, 255, 255, .3);
+  margin-top: 50px;
+}
+
+.strategy-button {
+  flex: 1;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  text-align: center;
+  white-space: nowrap;
+  border: 1px solid #000000;
+}
+
+.strategy-button.outline {
+  background: transparent;
+  color: #000000;
+}
+
+.strategy-button.outline:hover {
+  background: rgba(0, 0, 0, 0.05);
+  transform: translateY(-1px);
+}
+
+.strategy-button.primary {
+  background: #000000;
+  color: white;
+  margin-top: 0px;
+}
+
+.strategy-button.primary:hover {
+  background: #222222;
+  transform: translateY(-1px);
+}
+
+.strategy-button.primary[data-restart="true"] {
+  background: transparent;
+  color: #000000;
+  border: 1px solid rgb(0, 0, 0, .2);
+}
+
+.strategy-button.primary[data-restart="true"]:hover {
+  background: rgba(255, 255, 255, 1);
+  border: 1px solid rgb(0, 0, 0, .8);
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.tool-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s ease;
+}
+
+.tool-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.tool-icon {
+  width: 48px;
+  height: 48px;
+  background: #f7fafc;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  color: #0a2144;
+}
+
+.tool-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #0a2144;
+  margin-bottom: 1rem;
+  font-family: 'Merriweather', Georgia, serif;
+}
+
+.tool-description {
+  color: #4a5568;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.tool-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+}
+
+.tool-features li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #2d3748;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.feature-icon {
+  color: #7069E7;
+  flex-shrink: 0;
+}
+
+.coming-soon {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.coming-soon:hover {
+  background: #0a2144;
+  transform: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .tools-container {
+    padding: 1rem;
+  }
+
+  .tools-container.shifted {
+    transform: none;
+  }
+
+  .tools-title {
+    font-size: 2rem;
+  }
+
+  .tools-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .strategy-buttons {
+    flex-direction: column;
+  }
+
+  .strategy-button {
+    width: 100%;
+    padding: 0.875rem 1.25rem;
+    font-size: 0.95rem;
+    white-space: normal;
+  }
+}

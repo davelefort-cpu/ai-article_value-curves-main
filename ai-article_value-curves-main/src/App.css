@@ -1,0 +1,16 @@
+.app {
+  min-height: 100vh;
+}
+
+.app.chat-open {
+  overflow-x: hidden;
+}
+
+.main-content {
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.main-content.transitioning {
+  opacity: 0;
+}

@@ -1,0 +1,159 @@
+.article-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+  position: relative;
+  top: 50px;
+  width: 400px;
+}
+
+.actions-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: rgb(255, 255, 255, 1);
+  color: #776CDE;
+  cursor: pointer;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgb(119, 108, 222, 0);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  border-radius: 8px;
+  padding: 10px 20px;
+  /* Ensure consistent border width */
+  outline: 8px solid transparent;
+  transition: outline-color 0.3s ease;
+}
+
+.folder-tab-container {
+  position: relative;
+  background: #2F3B85; /* deep blue background like your image */
+  height: 64px;         /* adjust based on your header height */
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-top: 30px;    /* lift content up to nest the tab */
+}
+
+/* This mimics the "slot" cutout with rounded inner corners */
+.folder-tab-slot {
+  background: white;
+  height: 38px;
+  width: 300px;
+  border-radius: 20px 20px 12px 12px;
+  box-shadow: 0 -8px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  clip-path: inset(-10px 0px 0px 0px round 20px 20px 12px 12px);
+}
+
+/* The button floats visually inside the white slot */
+.folder-tab-button {
+  background: white;
+  border: 1px solid rgba(119, 108, 222, 0.7);
+  padding: 0.5rem 1rem;
+  border-radius: 8px 8px 0 0;
+  font-weight: 500;
+  color: #776CDE;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+}
+
+
+
+.actions-button:hover {
+  background-color: rgb(255, 255, 255, 1);
+  outline-color: #F7F4E0;
+}
+
+.actions-menu {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 20;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  z-index: 1000;
+  min-width: 170px;
+  animation: fadeIn 0.2s ease;
+ }
+
+.action-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 6px;
+  color: #333;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  width: 100%;
+  text-align: left;
+}
+
+.action-item:hover {
+  background: #F7F7FD;
+  color: #7069E8;
+}
+
+
+.actions-button-container {
+  position: sticky;
+  top: 80px; /* Adjust this value to match the height of your global header */
+  z-index: 1000; /* Ensure it appears above other elements */
+}
+
+
+
+.menu-divider {
+  height: 1px;
+  background: #e2e8f0;
+  margin: 0.25rem 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.transition-transform {
+  transition: transform 0.2s ease;
+}
+
+.rotate-180 {
+  transform: rotate(180deg);
+}
+
+.tab-folder-shape {
+  position: relative;
+  background-color: #fff;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 0.25rem 1rem;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  z-index: 2;
+}

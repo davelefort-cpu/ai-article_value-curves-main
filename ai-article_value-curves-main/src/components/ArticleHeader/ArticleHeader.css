@@ -1,0 +1,68 @@
+.article-header {
+  margin-bottom: 2rem;
+  max-width: 800px;
+  position: relative;
+}
+
+.article-category {
+  font-size: 1rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.article-category-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.sticky-actions-container {
+  position: sticky;
+  top: 80px; /* Adjust based on your header height */
+  z-index: 200; /* Higher than article background but below modal popups */
+  background: rgba(250, 244, 221, 0.95); /* Light background */
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+}
+
+.article-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #0a2144;
+  margin-bottom: 1rem;
+}
+
+.article-title br {
+  margin-top: 0.25rem;
+}
+
+.article-meta {
+  margin-bottom: 0.5rem;
+}
+
+.article-by {
+  font-style: normal;
+  margin-right: 0.25rem;
+}
+
+.article-author {
+  font-weight: 600;
+}
+
+.article-publication {
+  color: #666;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+  .article-title {
+    font-size: 1.75rem;
+  }
+}

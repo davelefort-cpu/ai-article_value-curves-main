@@ -1,0 +1,127 @@
+.value-curves-page {
+  min-height: 100vh;
+  background-color: #FAF4DD;
+  padding-top: 100px;
+}
+
+.value-curves-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  transition: transform 0.3s ease-in-out;
+}
+
+.value-curves-container.shifted {
+  transform: translateX(-300px);
+}
+
+.value-curves-content {
+  max-width: 800px;
+  margin: 0 auto;
+  opacity: 0;
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+.value-curves-header {
+  margin-bottom: 2rem;
+}
+
+.value-curve-table th{
+  text-align: center !important;
+}
+
+.attrNames {
+  padding-left: 10px !important;
+}
+
+.value-curves-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0a2144;
+  margin-bottom: 1rem;
+  font-family: 'Merriweather', Georgia, serif;
+}
+
+.value-curves-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #4a5568;
+  margin-bottom: 2rem;
+}
+
+.value-curves-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2.5rem;
+  text-align: left;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.value-curves-card h2 {
+  font-size: 1.8rem;
+  color: #0a2144;
+  margin-bottom: 1rem;
+  font-family: 'Merriweather', Georgia, serif;
+}
+
+.value-curves-card p {
+  color: #4a5568;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* highlight the whole row */
+.row-added    { background-color: rgba(46, 204, 113, 0.2); }
+.row-removed  { background-color: rgba(231, 76, 60, 0.2); }
+
+/* optionally tint individual cells */
+.cell-added   { background-color: rgba(46, 204, 113, 0.1); }
+.cell-removed { background-color: rgba(231, 76, 60, 0.1); }
+
+.start-exercise-button {
+  background: #0a2144;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.start-exercise-button:hover {
+  background: #0d2b5a;
+  transform: translateY(-1px);
+}
+
+.strategy-button.primary.outlined {
+  background-color: transparent;
+  border: 1px solid rgb(0, 0, 0, .2);
+  color: #000;
+}
+
+.strategy-button.primary.outlined:hover {
+  background-color: #FFFFFF;
+  border: 1px solid rgb(0, 0, 0, 1);
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .value-curves-container {
+    padding: 1rem;
+  }
+
+  .value-curves-container.shifted {
+    transform: none;
+  }
+
+  .value-curves-title {
+    font-size: 2rem;
+  }
+
+  .value-curves-card {
+    padding: 1.5rem;
+  }
+}

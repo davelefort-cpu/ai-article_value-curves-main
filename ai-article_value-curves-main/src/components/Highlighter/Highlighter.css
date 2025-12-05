@@ -1,0 +1,162 @@
+.highlighter-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  border: 1px solid #DDDDDD;
+  color: #000000;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.highlighter-button:hover {
+  background-color: #FFFFFF;
+  border-color: #222222;
+  color: #000000;
+}
+
+.highlighter-button.active {
+  background-color: rgba(255, 235, 59, 0.70);
+  border-color: rgba(255, 235, 59, 0.70);
+  color: #000000;
+}
+
+.highlighter-button.active:hover {
+  border-color: #222222;
+}
+
+.highlight-context-menu {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  z-index: 1100;
+  animation: fadeIn 0.2s ease;
+  pointer-events: auto;
+  min-width: 160px;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.highlight-context-menu.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.highlight-context-menu button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 6px;
+  color: #333;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  width: 100%;
+  text-align: left;
+}
+
+.highlight-context-menu button:hover {
+  background: #f3f4f6;
+  color: #7069E8;
+}
+
+.highlight-context-menu .menu-divider {
+  height: 1px;
+  background: #e2e8f0;
+  margin: 0.25rem 0;
+}
+
+.highlighted-text {
+  background-color: rgba(255, 235, 59, 0.70);
+  position: relative;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 5px 0;
+}
+
+.highlighted-text:hover {
+  background-color: rgba(255, 235, 59, 0.70);
+}
+
+/* Custom cursor styles */
+.article-content.highlighter-active * {
+  cursor: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAF0WlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgOS4xLWMwMDIgNzkuZGJhM2RhM2I1LCAyMDIzLzEyLzE1LTEwOjQyOjM3ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIiB4bWxuczpzdEV2dD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL3NUeXBlL1Jlc291cmNlRXZlbnQjIiB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgMjUuNCAoTWFjaW50b3NoKSIgeG1wOkNyZWF0ZURhdGU9IjIwMjQtMDEtMjJUMTU6NDc6NDctMDU6MDAiIHhtcDpNZXRhZGF0YURhdGU9IjIwMjQtMDEtMjJUMTU6NDc6NDctMDU6MDAiIHhtcDpNb2RpZnlEYXRlPSIyMDI0LTAxLTIyVDE1OjQ3OjQ3LTA1OjAwIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjY0ZDY1ZjE3LTI5ZDAtNDI5ZC1hZjY3LTI5ZjFkNzY0ZjA4YiIgeG1wTU06RG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOjY0ZDY1ZjE3LTI5ZDAtNDI5ZC1hZjY3LTI5ZjFkNzY0ZjA4YiIgeG1wTU06T3JpZ2luYWxEb2N1bWVudElEPSJ4bXAuZGlkOjY0ZDY1ZjE3LTI5ZDAtNDI5ZC1hZjY3LTI5ZjFkNzY0ZjA4YiIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiPiA8eG1wTU06SGlzdG9yeT4gPHJkZjpTZXE+IDxyZGY6bGkgc3RFdnQ6YWN0aW9uPSJjcmVhdGVkIiBzdEV2dDppbnN0YW5jZUlEPSJ4bXAuaWlkOjY0ZDY1ZjE3LTI5ZDAtNDI5ZC1hZjY3LTI5ZjFkNzY0ZjA4YiIgc3RFdnQ6d2hlbj0iMjAyNC0wMS0yMlQxNTo0Nzo0Ny0wNTowMCIgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWRvYmUgUGhvdG9zaG9wIDI1LjQgKE1hY2ludG9zaCkiLz4gPC9yZGY6U2VxPiA8L3htcE1NOkhpc3Rvcnk+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+wZXPWAAAAYNJREFUWIXtlz1Ow0AQhd/YG1ggUdAhUXALSoQE4gKcgBsg7sEluAGi5QhIlEgUkRAlEl0kfgpHyK8oMhufYNdeex3vxhG0+aSV1zP7xuOdWVvYtg0VDg4Bh0Wvvr+8/ADwDuBZZWEVXAHYBXALYFtlYRWEABYAUgALlYVVQIXnAHYA3AHYUllYBZcA9gDcANhUWVgFQwC7AO4BbKgsrIIQwD6AewCbKgurYAhgD8ADgA2VhVVwAWAfwEMAGwrrUng6nQJADiADkKksroKQwlMAGYBUZXEVXFB4BiAFsKqysAouKDwFkAFYVVlcBSGFZwBSAGsqC6vgnMLnADIAayqLq+CcwjMAKYB1lcVVEFJ4BiAFsK6yuArOKHwOIAWwobK4Cs4oPAOQAthQWVwFIYXPAaQANlUWV8EphWcAUgCbKour4JTCM/x9B2yqLK6CkMIzACmALZXFVXBC4XMAKYAtlcVVcELhGYAUwLbK4ioIKTwDkALYVllcBccUPgeQAthWWVwFvwC1+jHn0jTyIQAAAABJRU5ErkJggg==') 0 24, text;
+}
+
+/* Everywhere else, use the default cursor behavior */
+body, * {
+  cursor: auto;
+}
+
+
+.article-content:not(.highlighter-active) {
+  cursor: default;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* Allow selection specifically in the article content */
+.article-content {
+  user-select: text;
+}
+
+/* Optional: Ensure buttons and interactive elements stay unselectable */
+button, .highlight-context-menu {
+  user-select: none;
+}
+
+/* Yellow highlight only in the article content */
+.article-content ::selection {
+  background-color: rgba(255, 235, 59, 0.70); /* Yellow */
+  color: inherit; /* Keep the text color consistent */
+}
+
+/* Optional: Normal selection elsewhere (default browser behavior) */
+::selection {
+  background-color: #b3d4fc; /* Light blue or browser default */
+  color: inherit;
+}
+
+/* Allow selection everywhere (default browser behavior) */
+body {
+  user-select: text;
+}
+
+/* Prevent selection only in buttons and context menus */
+button, .highlight-context-menu {
+  user-select: none;
+}
+
+/* Customize selection color inside the article content */
+.article-content ::selection {
+  background-color: rgba(255, 235, 59, 0.70); /* Yellow */
+  color: inherit;
+}
+
+/* Use default selection color outside article content */
+body ::selection {
+  background-color: #DDEAFA; /* Light blue */
+  color: inherit;
+}
+
